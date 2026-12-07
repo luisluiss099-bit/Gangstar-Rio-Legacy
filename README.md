@@ -1,2 +1,35 @@
-# Gangstar-Rio-Legacy
-Unofficial preservation, compatibility and graphics enhancement project for Gangstar Rio on modern Android.
+# Gangstar Rio — Legacy Enhanced Edition
+
+**Android Legacy Project · v1.0 AIO · Projeto independente de preservação digital**
+
+[English](README.en.md) · [Instalação](INSTALL.md) · [Histórico](CHANGELOG.md) · [Compatibilidade](COMPATIBILITY.md) · [Créditos](CREDITS.md)
+
+Projeto de compatibilidade e aprimoramento do clássico Gangstar Rio: City of Saints em dispositivos Android modernos. A edição 1.0 corresponde à V7, com empacotamento AIO offline validado pelo responsável no Galaxy S23 Ultra.
+
+## Recursos
+
+- Correção da inicialização e do caminho dos recursos OBB.
+- Menu de configurações com preferências persistentes.
+- Limite selecionável de 30 ou 60 FPS e contador opcional.
+- Perfis com escala de renderização solicitada de até 150% e distância de visão ampliada em 25%.
+- Filtragem anisotrópica solicitada de até 16x.
+- Gamepad Bluetooth e sensibilidade ajustável da câmera.
+- Tela cheia ou área segura.
+- Empacotamento AIO com extração local e edição offline, validado em teste pessoal.
+
+## Compatibilidade
+
+| Dispositivo | Sistema | Resultado |
+| --- | --- | --- |
+| Galaxy S23 Ultra (Snapdragon 8 Gen 2 / Adreno 740) | Android 17 | Jogabilidade e recursos testados pelo mantenedor |
+| Outros dispositivos | — | Não testados |
+
+A engine continua ARM de 32 bits. O limite de 60 FPS não garante desempenho constante. As sombras originais foram preservadas; não há MSAA/FXAA dedicado nesta edição. O aviso de compatibilidade do Android pode aparecer.
+
+## Instalação e distribuição
+
+Consulte [INSTALL.md](INSTALL.md). Este repositório documenta o projeto e não contém o APK comercial, OBB, chaves de assinatura ou arquivos proprietários. Correções independentes poderão ser publicadas em Releases quando estiverem prontas e autorizadas. Não há download público do jogo neste pacote.
+
+## Responsável
+
+Luis Eduardo Lopes — Android Legacy Project. Projeto não oficial, sem vínculo com a Gameloft. O jogo e suas marcas pertencem aos respectivos titulares. A documentação não concede direitos sobre o jogo original.
