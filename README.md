@@ -1,3 +1,4 @@
+![Gangstar Rio Legacy Enhanced Edition](banner.png)
 # Gangstar Rio — Legacy Enhanced Edition
 
 **Android Legacy Project · v1.0 AIO · Projeto independente de preservação digital**
