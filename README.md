@@ -16,6 +16,13 @@ Projeto de compatibilidade e aprimoramento do clássico Gangstar Rio: City of Sa
 - Filtragem anisotrópica solicitada de até 16x.
 - Gamepad Bluetooth e sensibilidade ajustável da câmera.
 - Tela cheia ou área segura.
+- ## Gameplay Screenshots
+
+![Gameplay 1](gameplay01.jpg)
+![Gameplay 2](gameplay02.jpg)
+![Gameplay 3](gameplay03.jpg)
+![Gameplay 4](gameplay04.jpg)
+![Gameplay 5](gameplay05.jpg)
 - Empacotamento AIO com extração local e edição offline, validado em teste pessoal.
 
 ## Compatibilidade
