@@ -44,6 +44,10 @@ Se o projeto te ajudou, você pode apoiar o Android Legacy Project com uma doaç
 
 **Chave Pix:** `9b1b0731-c696-44f5-8102-2e7429791026`
 
+## Redes sociais
+
+- Instagram: [@luis_ed9056](https://www.instagram.com/luis_ed9056)
+
 ## Responsável
 
 Luis Eduardo Lopes — Android Legacy Project. Projeto não oficial, sem vínculo com a Gameloft. O jogo e suas marcas pertencem aos respectivos titulares. A documentação não concede direitos sobre o jogo original.
