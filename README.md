@@ -7,6 +7,18 @@
 
 Projeto de compatibilidade e aprimoramento do clássico Gangstar Rio: City of Saints em dispositivos Android modernos. A edição 1.0 corresponde à V7, com empacotamento AIO offline validado pelo responsável no Galaxy S23 Ultra.
 
+## ✅ Atualização de compatibilidade — 09/12/2026
+
+A versão AL64 v1.0 foi testada e validada com sucesso em dois Samsung Galaxy A57.
+
+- Compatibilidade confirmada nesses dispositivos.
+- Funcionamento validado em GPU Samsung Xclipse.
+- Camada de tradução ARM32 para ARM64 funcional nos aparelhos testados.
+
+Agradecemos aos testers que contribuíram para essa validação!
+
+Android Legacy Project
+
 ## Recursos
 
 - Correção da inicialização e do caminho dos recursos OBB.
@@ -30,6 +42,7 @@ Projeto de compatibilidade e aprimoramento do clássico Gangstar Rio: City of Sa
 | Dispositivo | Sistema | Resultado |
 | --- | --- | --- |
 | Galaxy S23 Ultra (Snapdragon 8 Gen 2 / Adreno 740) | Android 17 | Jogabilidade e recursos testados pelo mantenedor |
+| Samsung Galaxy A57 (GPU Samsung Xclipse) — 2 aparelhos testados | — | Compatibilidade confirmada em 09/12/2026; camada de tradução ARM32 → ARM64 funcional |
 | Outros dispositivos | — | Não testados |
 
 A engine continua ARM de 32 bits. O limite de 60 FPS não garante desempenho constante. As sombras originais foram preservadas; não há MSAA/FXAA dedicado nesta edição. O aviso de compatibilidade do Android pode aparecer.
