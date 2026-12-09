@@ -44,6 +44,12 @@ Se o projeto te ajudou, você pode apoiar o Android Legacy Project com uma doaç
 
 **Chave Pix:** `9b1b0731-c696-44f5-8102-2e7429791026`
 
+![QR Code Pix](pix-qrcode.png)
+
+```
+00020126580014br.gov.bcb.pix01369b1b0731-c696-44f5-8102-2e74297910265204000053039865802BR5918LUIS EDUARDO LOPES6007BACABAL62070503***630402DD
+```
+
 ## Redes sociais
 
 - Instagram: [@luis_ed9056](https://www.instagram.com/luis_ed9056)
