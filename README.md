@@ -38,6 +38,12 @@ A engine continua ARM de 32 bits. O limite de 60 FPS não garante desempenho con
 
 Consulte [INSTALL.md](INSTALL.md). Este repositório documenta o projeto e não contém o APK comercial, OBB, chaves de assinatura ou arquivos proprietários. Correções independentes poderão ser publicadas em Releases quando estiverem prontas e autorizadas. Não há download público do jogo neste pacote.
 
+## Apoie o projeto
+
+Se o projeto te ajudou, você pode apoiar o Android Legacy Project com uma doação via Pix:
+
+**Chave Pix:** `9b1b0731-c696-44f5-8102-2e7429791026`
+
 ## Responsável
 
 Luis Eduardo Lopes — Android Legacy Project. Projeto não oficial, sem vínculo com a Gameloft. O jogo e suas marcas pertencem aos respectivos titulares. A documentação não concede direitos sobre o jogo original.
