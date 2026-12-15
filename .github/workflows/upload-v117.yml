@@ -1,0 +1,19 @@
+name: upload-v117
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download APK from Drive
+        run: |
+          curl -L --fail -o Gangstar-Rio-Legacy-V2-1.17.apk "https://drive.usercontent.google.com/download?id=14bDh6dopfOvoYtB74KE7rXPWfgZ4qIAS&export=download&confirm=t"
+          ls -la Gangstar-Rio-Legacy-V2-1.17.apk
+          test "$(stat -c%s Gangstar-Rio-Legacy-V2-1.17.apk)" = "2145570609"
+      - name: Upload asset and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload v1.17 Gangstar-Rio-Legacy-V2-1.17.apk --clobber --repo luisluiss099-bit/Gangstar-Rio-Legacy
+          gh release edit v1.17 --draft=false --latest --repo luisluiss099-bit/Gangstar-Rio-Legacy
